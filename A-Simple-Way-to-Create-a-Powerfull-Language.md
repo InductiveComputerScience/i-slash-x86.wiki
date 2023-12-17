@@ -1,5 +1,3 @@
-# A Simple Way to Create a Powerfull Language
-
 The following is a description of a simple way to create a powerful programming language. It uses few traditional techniques, but instead translates a program almost directly to assembly/machine code.
 
 The compiler/translator is [available as open source here](https://github.com/InductiveComputerScience/i-slash-x86).
