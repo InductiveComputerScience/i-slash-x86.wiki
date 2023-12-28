@@ -1,1 +1,1 @@
-To learn about I/x86, check out the article [A Simple Way to Create a Powerfull Language](https://github.com/InductiveComputerScience/i-slash-x86/wiki/A-Simple-Way-to-Create-a-Powerfull-Language).
+To learn about I/x86, check out the article [A Simple Way to Create a Powerful Language](https://github.com/InductiveComputerScience/i-slash-x86/wiki/A-Simple-Way-to-Create-a-Powerful-Language).
